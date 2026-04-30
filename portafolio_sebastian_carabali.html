@@ -1,0 +1,151 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+.port{font-family:var(--font-sans);background:#0d0d0f;color:#e8e8e8;min-height:100vh;padding:0;}
+.hero{padding:3rem 2rem 2.5rem;border-bottom:0.5px solid #2a2a2e;}
+.avatar{width:56px;height:56px;border-radius:50%;background:#1a1a2e;border:1.5px solid #534AB7;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:500;color:#AFA9EC;margin-bottom:1.25rem;}
+.hero h1{font-size:28px;font-weight:500;color:#f0f0f0;margin-bottom:6px;}
+.hero .role{font-size:15px;color:#888;margin-bottom:1rem;}
+.hero .bio{font-size:14px;color:#aaa;line-height:1.7;max-width:520px;margin-bottom:1.25rem;}
+.tags{display:flex;flex-wrap:wrap;gap:6px;}
+.tag{padding:4px 12px;border-radius:999px;font-size:12px;border:0.5px solid #534AB7;color:#AFA9EC;background:#1a1a2e;}
+.section{padding:2rem;}
+.section+.section{border-top:0.5px solid #1e1e22;}
+.sec-title{font-size:13px;color:#555;text-transform:uppercase;letter-spacing:1px;margin-bottom:1.25rem;font-weight:500;}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;}
+.card{background:#111114;border:0.5px solid #2a2a2e;border-radius:12px;padding:1rem 1.25rem;transition:border-color 0.2s;}
+.card:hover{border-color:#534AB7;}
+.card-icon{width:36px;height:36px;border-radius:8px;margin-bottom:12px;display:flex;align-items:center;justify-content:center;font-size:16px;}
+.card h3{font-size:14px;font-weight:500;color:#e8e8e8;margin-bottom:5px;}
+.card p{font-size:13px;color:#666;line-height:1.6;margin-bottom:10px;}
+.card-tag{font-size:11px;padding:3px 8px;border-radius:999px;background:#1a1a2e;color:#7F77DD;display:inline-block;}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;}
+.skill{background:#111114;border:0.5px solid #2a2a2e;border-radius:10px;padding:12px 14px;}
+.skill-name{font-size:13px;font-weight:500;color:#e0e0e0;margin-bottom:8px;}
+.bar-bg{height:4px;background:#1e1e22;border-radius:2px;}
+.bar-fill{height:4px;border-radius:2px;background:#534AB7;}
+.skill-level{font-size:11px;color:#555;margin-top:5px;}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;}
+.contact-item{background:#111114;border:0.5px solid #2a2a2e;border-radius:10px;padding:12px 14px;display:flex;align-items:center;gap:10px;}
+.contact-dot{width:8px;height:8px;border-radius:50%;background:#534AB7;flex-shrink:0;}
+.contact-info{}
+.contact-label{font-size:11px;color:#555;margin-bottom:2px;}
+.contact-val{font-size:13px;color:#AFA9EC;}
+.badge-new{font-size:10px;padding:2px 7px;border-radius:999px;background:#0F6E56;color:#9FE1CB;margin-left:6px;vertical-align:middle;}
+</style>
+
+<div class="port">
+  <div class="hero">
+    <div class="avatar">SC</div>
+    <h1>Sebastián Carabali</h1>
+    <p class="role">Desarrollador de software <span style="color:#534AB7;">·</span> Santander de Quilichao, Cauca</p>
+    <p class="bio">Estudiante de desarrollo de software apasionado por la tecnología y la inteligencia artificial. Construyo soluciones digitales para negocios y personas. Primer semestre, muchas ganas de crecer.</p>
+    <div class="tags">
+      <span class="tag">Python</span>
+      <span class="tag">HTML & CSS</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">IA & automatizaciones</span>
+      <span class="tag">Disponible para proyectos</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="sec-title">Proyectos</p>
+    <div class="projects">
+      <div class="card">
+        <div class="card-icon" style="background:#1a1a2e;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7F77DD" stroke-width="2"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M12 8v4l3 3"/></svg>
+        </div>
+        <h3>Tutor IA para estudiantes <span class="badge-new">nuevo</span></h3>
+        <p>Chatbot educativo especializado para estudiantes colombianos. Explica temas con ejemplos del contexto local.</p>
+        <span class="card-tag">Python · IA · API</span>
+      </div>
+      <div class="card">
+        <div class="card-icon" style="background:#0d1a14;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D9E75" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <h3>Generador de documentos freelancer</h3>
+        <p>App que genera propuestas, contratos y correos profesionales automáticamente con IA para freelancers.</p>
+        <span class="card-tag">JavaScript · IA · API</span>
+      </div>
+      <div class="card">
+        <div class="card-icon" style="background:#1a0d0d;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D85A30" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+        </div>
+        <h3>Proyectos en progreso</h3>
+        <p>Actualmente aprendiendo y construyendo nuevas herramientas. Nuevos proyectos próximamente en GitHub.</p>
+        <span class="card-tag">En construcción</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="sec-title">Habilidades</p>
+    <div class="skills-grid">
+      <div class="skill">
+        <p class="skill-name">Python</p>
+        <div class="bar-bg"><div class="bar-fill" style="width:45%"></div></div>
+        <p class="skill-level">Aprendiendo</p>
+      </div>
+      <div class="skill">
+        <p class="skill-name">HTML & CSS</p>
+        <div class="bar-bg"><div class="bar-fill" style="width:55%"></div></div>
+        <p class="skill-level">Básico-intermedio</p>
+      </div>
+      <div class="skill">
+        <p class="skill-name">JavaScript</p>
+        <div class="bar-bg"><div class="bar-fill" style="width:35%"></div></div>
+        <p class="skill-level">Aprendiendo</p>
+      </div>
+      <div class="skill">
+        <p class="skill-name">Git & GitHub</p>
+        <div class="bar-bg"><div class="bar-fill" style="width:40%"></div></div>
+        <p class="skill-level">Básico</p>
+      </div>
+      <div class="skill">
+        <p class="skill-name">APIs & IA</p>
+        <div class="bar-bg"><div class="bar-fill" style="width:50%"></div></div>
+        <p class="skill-level">Intermedio</p>
+      </div>
+      <div class="skill">
+        <p class="skill-name">Resolución de problemas</p>
+        <div class="bar-bg"><div class="bar-fill" style="width:80%"></div></div>
+        <p class="skill-level">Fuerte</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="sec-title">Sobre mí</p>
+    <p style="font-size:14px;color:#888;line-height:1.8;max-width:560px;">
+      Tengo 17 años y estudio desarrollo de software en la noche mientras busco crecer profesionalmente. Soy de Santander de Quilichao, Cauca, y me apasiona la tecnología, la inteligencia artificial y crear soluciones que ayuden a personas y negocios. Aprendo rápido, soy comprometido y siempre entrego lo que prometo.
+    </p>
+  </div>
+
+  <div class="section">
+    <p class="sec-title">Contacto</p>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <div class="contact-dot"></div>
+        <div class="contact-info">
+          <p class="contact-label">WhatsApp</p>
+          <p class="contact-val">312 239 5326</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-dot"></div>
+        <div class="contact-info">
+          <p class="contact-label">Correo</p>
+          <p class="contact-val">sebasmina21@gmail.com</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-dot"></div>
+        <div class="contact-info">
+          <p class="contact-label">Ubicación</p>
+          <p class="contact-val">Santander de Quilichao, Cauca</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
